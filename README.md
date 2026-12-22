@@ -142,6 +142,10 @@ sistema de autenticación de usuarios.
 
 ## 8. Metodología de trabajo
 
+### Tablero de gestión del proyecto
+
+[Acceder al tablero de Trello de Forja Rep] https://trello.com/b/CoqltOO1/forjarep-20-desarrollo-fullstack
+
 Para la organización del proyecto se utilizará Kanban
 mediante un tablero de Trello.
 
