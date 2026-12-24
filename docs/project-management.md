@@ -95,15 +95,17 @@ correcciones necesarias.
 Para identificar las diferentes áreas del proyecto se
 ha establecido un sistema de etiquetas de colores.
 
-| Verde | Interfaz de usuario | Componentes y funcionalidades de React |
-| Azul | Servidor y API | Desarrollo del backend y endpoints |
-| Morado | Base de datos | Supabase y PostgreSQL |
-| Amarillo | Documentación | Elaboración de documentos |
-| Naranja | Diseño visual | Estilos y experiencia de usuario |
-| Rojo | Errores | Corrección de fallos |
-| Negro | Configuración | Instalación y configuración |
-| Celeste | Pruebas | Comprobaciones y validaciones |
-| Rosa | Funcionalidad opcional | Mejoras adicionales |
+| Color | Etiqueta | Finalidad |
+| --- | --- | --- |
+| ![](./images/etiqueta-verde.svg) Verde | Interfaz de usuario | Componentes y funcionalidades de React |
+| ![](./images/etiqueta-azul.svg) Azul | Servidor y API | Desarrollo del backend y endpoints |
+| ![](./images/etiqueta-morado.svg) Morado | Base de datos | Supabase y PostgreSQL |
+| ![](./images/etiqueta-amarillo.svg) Amarillo | Documentación | Elaboración de documentos |
+| ![](./images/etiqueta-naranja.svg) Naranja | Diseño visual | Estilos y experiencia de usuario |
+| ![](./images/etiqueta-rojo.svg) Rojo | Errores | Corrección de fallos |
+| ![](./images/etiqueta-negro.svg) Negro | Configuración | Instalación y configuración |
+| ![](./images/etiqueta-celeste.svg) Celeste | Pruebas | Comprobaciones y validaciones |
+| ![](./images/etiqueta-rosa.svg) Rosa | Funcionalidad opcional | Mejoras adicionales |
 
 Una misma tarjeta puede contener varias etiquetas cuando
 su desarrollo afecta a diferentes áreas del proyecto.
