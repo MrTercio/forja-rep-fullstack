@@ -95,17 +95,15 @@ correcciones necesarias.
 Para identificar las diferentes áreas del proyecto se
 ha establecido un sistema de etiquetas de colores.
 
-| Color | Etiqueta | Finalidad |
-|---|---|---|
-| 🟢 Verde | Interfaz de usuario | Componentes y funcionalidades de React |
-| 🔵 Azul | Servidor y API | Desarrollo del backend y endpoints |
-| 🟣 Morado | Base de datos | Supabase y PostgreSQL |
-| 🟡 Amarillo | Documentación | Elaboración de documentos |
-| 🟠 Naranja | Diseño visual | Estilos y experiencia de usuario |
-| 🔴 Rojo | Errores | Corrección de fallos |
-| ⚫ Negro | Configuración | Instalación y configuración |
-| 🩵 Celeste | Pruebas | Comprobaciones y validaciones |
-| 🩷 Rosa | Funcionalidad opcional | Mejoras adicionales |
+| Verde | Interfaz de usuario | Componentes y funcionalidades de React |
+| Azul | Servidor y API | Desarrollo del backend y endpoints |
+| Morado | Base de datos | Supabase y PostgreSQL |
+| Amarillo | Documentación | Elaboración de documentos |
+| Naranja | Diseño visual | Estilos y experiencia de usuario |
+| Rojo | Errores | Corrección de fallos |
+| Negro | Configuración | Instalación y configuración |
+| Celeste | Pruebas | Comprobaciones y validaciones |
+| Rosa | Funcionalidad opcional | Mejoras adicionales |
 
 Una misma tarjeta puede contener varias etiquetas cuando
 su desarrollo afecta a diferentes áreas del proyecto.
