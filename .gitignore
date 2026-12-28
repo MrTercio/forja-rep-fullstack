@@ -40,21 +40,3 @@ supabase/.branches/
 
 # Pruebas
 coverage/
-# Variables de entorno
-.env
-.env.*
-!.env.example
-
-# Backend
-server/node_modules/
-server/dist/
-
-# Supabase
-supabase/.temp/
-supabase/.branches/
-
-# Vercel
-.vercel/
-
-# Pruebas
-coverage/
