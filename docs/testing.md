@@ -1,8 +1,12 @@
 # Pruebas de Forja Rep
 
-En esta etapa se comprobó la lectura del catálogo de ejercicios en Supabase y el comportamiento de los [seis componentes de interfaz](components.md). La prueba de datos utilizó una sesión real de prueba. Los formularios y las acciones sobre rutinas se probaron con ejemplos locales.
+**Alcance de las pruebas.** Las capturas muestran la aplicación y sus componentes durante el desarrollo. Algunas pantallas se habilitaron temporalmente para comprobar un comportamiento concreto. El mensaje de nombre de usuario ocupado y la confirmación de eliminación son ejemplos simulados.
 
-[Catálogo](#1-pruebas-del-catálogo) · [Componentes](#2-pruebas-de-interfaz) · [Pantallas y consola](#3-pantallas-y-consola) · [Errores corregidos](#4-errores-corregidos) · [Pendientes](#5-pruebas-pendientes)
+La lectura de los 80 ejercicios de Supabase se comprobó con una cuenta de prueba ya creada. El registro y el inicio de sesión desde la interfaz pública siguen pendientes.
+
+Las [tres capturas de la biblioteca](#5-biblioteca-de-ejercicios) corresponden a la demostración local en Chrome. Para obtenerlas se usaron ventanas con dimensiones de escritorio y de móvil. La biblioteca muestra una copia de los ejercicios de la migración, sin consultar la API en tiempo real.
+
+[Catálogo](#1-pruebas-del-catálogo) · [Componentes](#2-pruebas-de-interfaz) · [Pantallas y consola](#3-pantallas-y-consola) · [Errores corregidos](#4-errores-corregidos) · [Biblioteca](#5-biblioteca-de-ejercicios) · [Pendientes](#6-pruebas-pendientes)
 
 ## 1. Pruebas del catálogo
 
@@ -103,7 +107,28 @@ La compilación de la copia limpia terminó correctamente y Oxlint no detectó i
 | `App` usaba `useState` sin importarlo. | Se añadió la importación desde React. | La ficha de ejercicio se abrió al pulsar el botón. |
 | Una segunda llamada a `useState` quedó fuera de `App`. | Se eliminó la declaración externa y se mantuvo el estado dentro del componente. | Desapareció el error de hooks y se abrió la página de confirmación. |
 
-## 5. Pruebas pendientes
+## 5. Biblioteca de ejercicios
+
+Las siguientes pruebas se ejecutaron con Playwright sobre la compilación local en Chrome 159, con ventanas de 1440 × 900 y 390 × 844. La fuente de datos fue la colección de muestra compartida mediante React Context. Esta prueba es independiente de la consulta autenticada a Supabase descrita en BD-04.
+
+| Caso | Pasos para reproducir | Resultado comprobado en ambos tamaños |
+|---|---|---|
+| UI-08 · Navegación | Abrir la portada y pulsar Comenzar. | Se mostraron las 80 tarjetas. |
+| UI-09 · Grupos | Elegir cada uno de los ocho grupos por separado. | Se mostraron diez ejercicios por grupo. |
+| UI-10 · Búsqueda | Filtrar por Glúteos y escribir GLUTEOS. Probar después una búsqueda sin coincidencias. | La búsqueda ignoró mayúsculas y tildes. El segundo intento mostró el aviso de lista vacía. |
+| UI-11 · Ficha | Abrir las instrucciones de Press de banca y pulsar Escape. | El diálogo mostró el nombre y la técnica del ejercicio. Escape cerró la ficha. |
+| UI-12 · Estado compartido | Seleccionar Press de banca, cambiar de grupo, limpiar filtros, consultar seleccionados, volver al inicio y entrar de nuevo. | Se conservó una selección. Al quitar el ejercicio, el contador bajó a cero. También se comprobó que al recargar la página se pierde la selección. Limpiar filtros restauró los 80 resultados. |
+| UI-13 · Presentación | Revisar el ancho de página, la distribución de tarjetas y los mensajes de consola. | Una columna en móvil y tres en escritorio. Sin desbordamiento horizontal ni errores o advertencias de consola durante el recorrido. |
+
+![Biblioteca de ejercicios en escritorio](images/biblioteca-escritorio.png)
+
+| Biblioteca en móvil | Instrucciones de un ejercicio |
+|---|---|
+| <img src="images/biblioteca-movil.png" alt="Vista móvil de las tarjetas de pecho" width="270"> | <img src="images/ficha-movil.png" alt="Ficha de press de banca" width="270"> |
+
+Se verificaron los tipos y la compilación con `npm run build`. Oxlint no detectó incidencias en el código de la aplicación. Para repetir la comprobación manual se pueden seguir los pasos del [README](../README.md).
+
+## 6. Pruebas pendientes
 
 - [ ] Comprobar con usuarios de prueba el rechazo de lectura sin sesión y la restricción de escritura en el catálogo.
 - [ ] Verificar navegación, formulario de registro, inicio y cierre de sesión, recuperación de contraseña y página 404.

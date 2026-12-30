@@ -173,7 +173,7 @@ siguientes fases:
 | 10 | Implementación de rutinas y entrenamientos |
 | 11 | Desarrollo de estadísticas y progreso |
 | 12 | Pruebas y corrección de errores |
-| 13 | Despliegue en Vercel |
+| 13 | Publicación de la aplicación tras las pruebas finales |
 | 14 | Documentación y presentación final |
 
 Estas fases podrán adaptarse en función de las necesidades

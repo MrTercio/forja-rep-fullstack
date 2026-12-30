@@ -262,7 +262,6 @@ plantear una migración de los datos existentes.
 - Git
 - GitHub
 - Trello
-- Vercel
 
 ## 12. Identidad visual
 

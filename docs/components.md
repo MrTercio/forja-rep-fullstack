@@ -1,6 +1,6 @@
 # Componentes de interfaz de Forja Rep
 
-La [portada](../src/App.tsx) utiliza dos instancias de `Button` para presentar las acciones principales. Los demás componentes se prepararon para los formularios, el catálogo y la gestión de rutinas. Están en [src/components/ui](../src/components/ui), con propiedades tipadas en TypeScript y estilos de Tailwind CSS.
+La [portada](../src/pages/HomePage.tsx) y la [biblioteca](../src/pages/ExercisesPage.tsx) comparten componentes de [src/components/ui](../src/components/ui). Cada componente utiliza propiedades tipadas en TypeScript y estilos de Tailwind CSS. La tarjeta de ejercicio añade la selección y la consulta de instrucciones.
 
 | Componente | Responsabilidad | Ejemplo de uso |
 |---|---|---|
@@ -10,6 +10,7 @@ La [portada](../src/App.tsx) utiliza dos instancias de `Button` para presentar l
 | [Loader](../src/components/ui/Loader.tsx) | Indicar una espera | Carga de ejercicios |
 | [Modal](../src/components/ui/Modal.tsx) | Mostrar contenido en una ventana | Técnica de un ejercicio |
 | [ConfirmDialog](../src/components/ui/ConfirmDialog.tsx) | Solicitar una decisión | Confirmar la eliminación de una rutina |
+| [ExerciseCard](../src/components/exercises/ExerciseCard.tsx) | Mostrar y seleccionar un ejercicio | Ver instrucciones |
 
 ## 1. Button
 
@@ -104,7 +105,41 @@ En la prueba, la función `terminar` cerraba la ventana y actualizaba un mensaje
 />
 ```
 
-## 7. Composición y pruebas
+## 7. ExerciseCard y biblioteca de ejercicios
+
+La [biblioteca](../src/pages/ExercisesPage.tsx) muestra una tarjeta por ejercicio y utiliza una sola ventana de detalle para toda la lista. Su estado local guarda la búsqueda, el filtro muscular, la vista de seleccionados y el ejercicio cuya ficha se está consultando.
+
+### Contrato de la tarjeta
+
+| Propiedad obligatoria | Tipo | Uso |
+|---|---|---|
+| `exercise` | `Exercise` | Muestra nombre, grupo muscular y equipamiento. El identificador permite seleccionar la tarjeta. |
+| `onDetails` | `(exercise: Exercise) => void` | Entrega el ejercicio a la página para mostrar sus instrucciones en `Modal`. |
+
+En este apartado el [tipo Exercise](../src/types/exercise.ts) incluye los cinco campos que necesita la interfaz. Es un subconjunto del contrato previsto en [el diseño de la API](design.md). Se admiten valores nulos para el material y las instrucciones. Las fechas y la URL de imagen se incorporarán al conectar el servidor.
+
+```tsx
+{filtered.map(item => (
+  <ExerciseCard key={item.id} exercise={item} onDetails={setDetail} />
+))}
+```
+
+### Cómo se comparte la selección
+
+1. [ExerciseProvider](../src/context/ExerciseProvider.tsx) envuelve las dos rutas de [App](../src/App.tsx). Proporciona el catálogo y mantiene en memoria los identificadores seleccionados mediante `useState`.
+2. [ExerciseContext](../src/context/ExerciseContext.ts) define el contrato de ese estado global. El hook [useExercises](../src/hooks/useExercises.ts) permite que la página y las tarjetas accedan a la misma selección.
+3. La [tarjeta](../src/components/exercises/ExerciseCard.tsx) llama a `toggleExercise(id)` al pulsar el botón de selección. Su icono y su atributo `aria-pressed` reflejan el estado. La página actualiza el contador y puede filtrar la selección.
+4. Como el proveedor permanece montado al volver a la [portada](../src/pages/HomePage.tsx), la selección se conserva al navegar. Recargar el navegador reinicia el estado.
+
+El [catálogo de muestra](../src/data/exercises.json) se obtuvo de los 80 registros de la [migración inicial](../supabase/migrations/20261228144103_seed_exercises.sql). Sus identificadores solo tienen sentido en esta demostración local. La página no consulta datos privados ni escribe en la base de datos. En el futuro, el servidor proporcionará los identificadores persistentes.
+
+### Composición y estilos
+
+La biblioteca reutiliza `Input` para la búsqueda, `Modal` para la ficha y `Button` para el cierre. La cuadrícula de Tailwind se adapta a una, dos o tres columnas. El estado seleccionado se distingue por el borde verde y el cambio del icono de suma a una marca de verificación.
+
+![Vista de la biblioteca de ejercicios](images/biblioteca-escritorio.png)
+
+## 8. Composición y pruebas
 
 ```text
 Input                   ConfirmDialog

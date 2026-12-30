@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "name": "Press de banca",
+    "muscleGroup": "Pecho",
+    "equipment": "Barra y banco plano",
+    "instructions": "Con los pies apoyados, baja la barra hacia el pecho y empuja hacia arriba sin rebotar."
+  },
+  {
+    "id": 2,
+    "name": "Press inclinado con barra",
+    "muscleGroup": "Pecho",
+    "equipment": "Barra y banco inclinado",
+    "instructions": "Apoya la espalda en el banco inclinado, baja la barra hacia la parte alta del pecho y vuelve a subirla."
+  },
+  {
+    "id": 3,
+    "name": "Press declinado",
+    "muscleGroup": "Pecho",
+    "equipment": "Barra y banco declinado",
+    "instructions": "Con las piernas sujetas al banco, baja la barra hacia la parte inferior del pecho y empuja hacia arriba."
+  },
+  {
+    "id": 4,
+    "name": "Aperturas con mancuernas",
+    "muscleGroup": "Pecho",
+    "equipment": "Mancuernas y banco plano",
+    "instructions": "Abre los brazos en arco con los codos ligeramente flexionados y vuelve a juntar las manos sobre el pecho."
+  },
+  {
+    "id": 5,
+    "name": "Fondos en paralelas",
+    "muscleGroup": "Pecho",
+    "equipment": "Barras paralelas",
+    "instructions": "Inclina ligeramente el torso, flexiona los codos hasta una profundidad cómoda y empuja las barras hacia abajo para subir."
+  },
+  {
+    "id": 6,
+    "name": "Flexiones de brazos",
+    "muscleGroup": "Pecho",
+    "equipment": "Peso corporal",
+    "instructions": "Apoya las manos algo más abiertas que los hombros y baja el cuerpo en bloque antes de empujar el suelo."
+  },
+  {
+    "id": 7,
+    "name": "Flexiones en pared",
+    "muscleGroup": "Pecho",
+    "equipment": "Pared",
+    "instructions": "Apoya las manos a la altura del pecho, acerca el cuerpo a la pared y empuja para volver."
+  },
+  {
+    "id": 8,
+    "name": "Press de pecho en máquina",
+    "muscleGroup": "Pecho",
+    "equipment": "Máquina de press de pecho",
+    "instructions": "Ajusta el asiento para que los agarres queden a la altura del pecho. Empuja al frente y regresa con control."
+  },
+  {
+    "id": 9,
+    "name": "Cruce de poleas",
+    "muscleGroup": "Pecho",
+    "equipment": "Poleas",
+    "instructions": "Desde una posición de brazos abiertos, acerca las manos delante del pecho y vuelve a abrirlas despacio."
+  },
+  {
+    "id": 10,
+    "name": "Press de suelo con mancuernas",
+    "muscleGroup": "Pecho",
+    "equipment": "Mancuernas",
+    "instructions": "Túmbate boca arriba, empuja las mancuernas hacia el techo y baja hasta que los brazos toquen suavemente el suelo."
+  },
+  {
+    "id": 11,
+    "name": "Press militar con barra",
+    "muscleGroup": "Hombros",
+    "equipment": "Barra",
+    "instructions": "Desde la parte alta del pecho, eleva la barra sobre la cabeza sin arquear la espalda y vuelve a bajar."
+  },
+  {
+    "id": 12,
+    "name": "Press sentado con mancuernas",
+    "muscleGroup": "Hombros",
+    "equipment": "Mancuernas y banco con respaldo",
+    "instructions": "Con la espalda apoyada, empuja las mancuernas desde los hombros hacia arriba y baja despacio."
+  },
+  {
+    "id": 13,
+    "name": "Elevaciones laterales",
+    "muscleGroup": "Hombros",
+    "equipment": "Mancuernas",
+    "instructions": "Eleva los brazos hacia los lados hasta la altura de los hombros y bájalos sin balancear el cuerpo."
+  },
+  {
+    "id": 14,
+    "name": "Elevaciones frontales alternas",
+    "muscleGroup": "Hombros",
+    "equipment": "Mancuernas",
+    "instructions": "Sube una mancuerna al frente hasta la altura del hombro, bájala y alterna de brazo."
+  },
+  {
+    "id": 15,
+    "name": "Aperturas inversas con mancuernas",
+    "muscleGroup": "Hombros",
+    "equipment": "Mancuernas",
+    "instructions": "Inclina el torso desde la cadera, abre los brazos hacia los lados y vuelve a acercarlos bajo el pecho."
+  },
+  {
+    "id": 16,
+    "name": "Tirón a la cara",
+    "muscleGroup": "Hombros",
+    "equipment": "Polea y cuerda",
+    "instructions": "Tira de la cuerda hacia la cara separando sus extremos y regresa con control."
+  },
+  {
+    "id": 17,
+    "name": "Elevación lateral con banda",
+    "muscleGroup": "Hombros",
+    "equipment": "Banda elástica",
+    "instructions": "Pisa un extremo de la banda y eleva el brazo del mismo lado sin encoger el hombro."
+  },
+  {
+    "id": 18,
+    "name": "Deslizamientos en pared",
+    "muscleGroup": "Hombros",
+    "equipment": "Pared",
+    "instructions": "Apoya los antebrazos en la pared y deslízalos hacia arriba y hacia abajo sin arquear la zona lumbar."
+  },
+  {
+    "id": 19,
+    "name": "Elevaciones en Y boca abajo",
+    "muscleGroup": "Hombros",
+    "equipment": "Peso corporal",
+    "instructions": "Túmbate boca abajo con los brazos en Y, eleva ligeramente las manos y vuelve a apoyarlas."
+  },
+  {
+    "id": 20,
+    "name": "Flexiones en pica",
+    "muscleGroup": "Hombros",
+    "equipment": "Peso corporal",
+    "instructions": "Con las caderas elevadas, flexiona los codos acercando la cabeza al suelo sin apoyarla y empuja para subir."
+  },
+  {
+    "id": 21,
+    "name": "Dominadas",
+    "muscleGroup": "Espalda",
+    "equipment": "Barra de dominadas",
+    "instructions": "Con las palmas hacia delante, acerca el pecho a la barra sin impulso y desciende con control."
+  },
+  {
+    "id": 22,
+    "name": "Jalón al pecho",
+    "muscleGroup": "Espalda",
+    "equipment": "Polea alta",
+    "instructions": "Sujeta la barra y dirige los codos hacia abajo hasta acercarla a la parte alta del pecho. Regresa despacio."
+  },
+  {
+    "id": 23,
+    "name": "Remo con barra",
+    "muscleGroup": "Espalda",
+    "equipment": "Barra",
+    "instructions": "Inclina el torso desde las caderas, acerca la barra al abdomen y extiende los brazos sin mover el tronco."
+  },
+  {
+    "id": 24,
+    "name": "Remo a una mano",
+    "muscleGroup": "Espalda",
+    "equipment": "Mancuerna y banco plano",
+    "instructions": "Apoya una mano en el banco y lleva la mancuerna hacia la cadera con el otro brazo. Repite al otro lado."
+  },
+  {
+    "id": 25,
+    "name": "Remo sentado en polea",
+    "muscleGroup": "Espalda",
+    "equipment": "Polea baja",
+    "instructions": "Desde una posición sentada, lleva el agarre hacia el abdomen y extiende los brazos sin balancearte."
+  },
+  {
+    "id": 26,
+    "name": "Remo con banda",
+    "muscleGroup": "Espalda",
+    "equipment": "Banda elástica",
+    "instructions": "Con la banda sujeta a un anclaje firme, lleva los codos hacia atrás y vuelve a extender los brazos."
+  },
+  {
+    "id": 27,
+    "name": "Jalón con brazos extendidos",
+    "muscleGroup": "Espalda",
+    "equipment": "Polea alta",
+    "instructions": "Mantén una ligera flexión de codos y baja la barra en arco hasta los muslos. Regresa despacio."
+  },
+  {
+    "id": 28,
+    "name": "Remo invertido",
+    "muscleGroup": "Espalda",
+    "equipment": "Barra fija baja",
+    "instructions": "Con el cuerpo alineado bajo la barra, acerca el pecho a ella y vuelve a extender los brazos."
+  },
+  {
+    "id": 29,
+    "name": "Aperturas en T boca abajo",
+    "muscleGroup": "Espalda",
+    "equipment": "Peso corporal",
+    "instructions": "Túmbate boca abajo con los brazos en cruz y levántalos ligeramente acercando los omóplatos. Baja con control."
+  },
+  {
+    "id": 30,
+    "name": "Remo en máquina con apoyo",
+    "muscleGroup": "Espalda",
+    "equipment": "Máquina de remo",
+    "instructions": "Apoya el pecho en el soporte, acerca los agarres hacia el torso y regresa sin despegarte del apoyo."
+  },
+  {
+    "id": 31,
+    "name": "Sentadilla con peso corporal",
+    "muscleGroup": "Piernas",
+    "equipment": "Peso corporal",
+    "instructions": "Flexiona las rodillas y las caderas manteniendo los pies apoyados. Empuja el suelo para volver a levantarte."
+  },
+  {
+    "id": 32,
+    "name": "Sentadilla con barra",
+    "muscleGroup": "Piernas",
+    "equipment": "Barra y soporte",
+    "instructions": "Coloca la barra sobre la parte alta de la espalda, baja con control y vuelve a subir manteniendo el torso estable."
+  },
+  {
+    "id": 33,
+    "name": "Sentadilla de copa",
+    "muscleGroup": "Piernas",
+    "equipment": "Mancuerna",
+    "instructions": "Sostén una mancuerna junto al pecho, desciende entre las piernas y vuelve a la posición inicial."
+  },
+  {
+    "id": 34,
+    "name": "Zancadas hacia atrás",
+    "muscleGroup": "Piernas",
+    "equipment": "Peso corporal",
+    "instructions": "Da un paso atrás, flexiona ambas rodillas y vuelve a juntar los pies. Alterna las piernas."
+  },
+  {
+    "id": 35,
+    "name": "Zancadas laterales",
+    "muscleGroup": "Piernas",
+    "equipment": "Peso corporal",
+    "instructions": "Da un paso lateral y lleva las caderas hacia atrás sobre la pierna que se flexiona. Regresa al centro y cambia de lado."
+  },
+  {
+    "id": 36,
+    "name": "Prensa de piernas",
+    "muscleGroup": "Piernas",
+    "equipment": "Prensa",
+    "instructions": "Mantén la pelvis apoyada, acerca la plataforma flexionando las rodillas y empuja sin bloquearlas."
+  },
+  {
+    "id": 37,
+    "name": "Extensión de rodillas en máquina",
+    "muscleGroup": "Piernas",
+    "equipment": "Máquina de extensiones",
+    "instructions": "Alinea las rodillas con el eje de la máquina y eleva el rodillo extendiendo las piernas. Baja despacio."
+  },
+  {
+    "id": 38,
+    "name": "Curl femoral sentado",
+    "muscleGroup": "Piernas",
+    "equipment": "Máquina de curl femoral",
+    "instructions": "Flexiona las rodillas para llevar el rodillo hacia abajo y regresa con control."
+  },
+  {
+    "id": 39,
+    "name": "Elevación de talones de pie",
+    "muscleGroup": "Piernas",
+    "equipment": "Peso corporal",
+    "instructions": "Eleva los talones manteniendo el apoyo en la parte delantera de los pies y baja lentamente."
+  },
+  {
+    "id": 40,
+    "name": "Sentadilla isométrica en pared",
+    "muscleGroup": "Piernas",
+    "equipment": "Pared",
+    "instructions": "Apoya la espalda en la pared, deslízate hasta una altura cómoda y mantén la posición antes de subir."
+  },
+  {
+    "id": 41,
+    "name": "Puente de glúteos",
+    "muscleGroup": "Glúteos",
+    "equipment": "Peso corporal",
+    "instructions": "Túmbate boca arriba con las rodillas flexionadas, eleva las caderas hasta alinear el tronco con los muslos y baja."
+  },
+  {
+    "id": 42,
+    "name": "Puente de glúteos a una pierna",
+    "muscleGroup": "Glúteos",
+    "equipment": "Peso corporal",
+    "instructions": "Eleva un pie y empuja el suelo con el otro para subir las caderas sin girar la pelvis. Cambia de lado."
+  },
+  {
+    "id": 43,
+    "name": "Empuje de cadera con barra",
+    "muscleGroup": "Glúteos",
+    "equipment": "Barra y banco plano",
+    "instructions": "Apoya la parte alta de la espalda en el banco y eleva la barra sobre la cadera hasta alinear el tronco y los muslos."
+  },
+  {
+    "id": 44,
+    "name": "Patada de glúteo en cuadrupedia",
+    "muscleGroup": "Glúteos",
+    "equipment": "Peso corporal",
+    "instructions": "Apoya manos y rodillas y eleva un muslo hacia atrás con la rodilla flexionada. Mantén la pelvis estable y alterna."
+  },
+  {
+    "id": 45,
+    "name": "Abducción de cadera de lado",
+    "muscleGroup": "Glúteos",
+    "equipment": "Peso corporal",
+    "instructions": "Túmbate de lado y eleva la pierna superior sin girar el tronco. Baja despacio y cambia de lado."
+  },
+  {
+    "id": 46,
+    "name": "Pasos laterales con banda",
+    "muscleGroup": "Glúteos",
+    "equipment": "Banda elástica",
+    "instructions": "Coloca la banda por encima de las rodillas, flexiona ligeramente las piernas y da pasos laterales manteniendo la tensión."
+  },
+  {
+    "id": 47,
+    "name": "Peso muerto rumano con mancuernas",
+    "muscleGroup": "Glúteos",
+    "equipment": "Mancuernas",
+    "instructions": "Lleva la cadera hacia atrás con las rodillas ligeramente flexionadas y las mancuernas cerca de las piernas. Extiende la cadera para subir."
+  },
+  {
+    "id": 48,
+    "name": "Subida al cajón",
+    "muscleGroup": "Glúteos",
+    "equipment": "Cajón estable",
+    "instructions": "Apoya un pie entero en el cajón y empuja con esa pierna para subir. Baja con control y cambia de pierna."
+  },
+  {
+    "id": 49,
+    "name": "Apertura de rodillas de lado",
+    "muscleGroup": "Glúteos",
+    "equipment": "Banda elástica",
+    "instructions": "De lado, con las rodillas flexionadas y la banda sobre ellas, separa las rodillas sin despegar los pies ni girar la pelvis."
+  },
+  {
+    "id": 50,
+    "name": "Extensión de cadera en polea",
+    "muscleGroup": "Glúteos",
+    "equipment": "Polea baja y tobillera",
+    "instructions": "Con la tobillera ajustada, lleva la pierna hacia atrás sin inclinar el torso y regresa despacio. Repite al otro lado."
+  },
+  {
+    "id": 51,
+    "name": "Plancha frontal",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Apoya los antebrazos y las puntas de los pies. Mantén el cuerpo alineado mientras respiras con normalidad."
+  },
+  {
+    "id": 52,
+    "name": "Plancha lateral",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Apoya el antebrazo bajo el hombro y eleva las caderas para alinear el cuerpo de lado. Repite del otro lado."
+  },
+  {
+    "id": 53,
+    "name": "Encogimiento abdominal",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Túmbate boca arriba con las rodillas flexionadas, eleva los hombros sin tirar del cuello y baja despacio."
+  },
+  {
+    "id": 54,
+    "name": "Encogimiento inverso",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Con las rodillas flexionadas sobre la cadera, eleva ligeramente la pelvis acercando las rodillas al pecho y vuelve a apoyarla."
+  },
+  {
+    "id": 55,
+    "name": "Bicho muerto",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Boca arriba, extiende a la vez un brazo y la pierna contraria sin arquear la espalda. Vuelve y alterna."
+  },
+  {
+    "id": 56,
+    "name": "Escaladores",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Desde una plancha con brazos extendidos, acerca una rodilla al pecho y alterna sin elevar la cadera."
+  },
+  {
+    "id": 57,
+    "name": "Bicicleta abdominal",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "Boca arriba, acerca un hombro a la rodilla opuesta mientras extiendes la otra pierna. Alterna con control."
+  },
+  {
+    "id": 58,
+    "name": "Plancha con toque de hombros",
+    "muscleGroup": "Abdomen",
+    "equipment": "Peso corporal",
+    "instructions": "En plancha alta, toca el hombro contrario con una mano y vuelve a apoyarla. Alterna evitando girar la pelvis."
+  },
+  {
+    "id": 59,
+    "name": "Press Pallof",
+    "muscleGroup": "Abdomen",
+    "equipment": "Banda elástica",
+    "instructions": "De lado a un anclaje firme, aleja las manos del pecho sin dejar que la banda gire el tronco. Cambia de lado."
+  },
+  {
+    "id": 60,
+    "name": "Elevación de rodillas en barra",
+    "muscleGroup": "Abdomen",
+    "equipment": "Barra de dominadas",
+    "instructions": "En suspensión, acerca las rodillas al pecho y desciende lentamente sin balancearte."
+  },
+  {
+    "id": 61,
+    "name": "Curl con barra",
+    "muscleGroup": "Bíceps",
+    "equipment": "Barra",
+    "instructions": "Con las palmas hacia arriba, flexiona los codos y eleva la barra sin impulsar el torso. Baja con control."
+  },
+  {
+    "id": 62,
+    "name": "Curl alterno con mancuernas",
+    "muscleGroup": "Bíceps",
+    "equipment": "Mancuernas",
+    "instructions": "Flexiona un codo girando la palma hacia arriba, baja la mancuerna y cambia de brazo."
+  },
+  {
+    "id": 63,
+    "name": "Curl martillo",
+    "muscleGroup": "Bíceps",
+    "equipment": "Mancuernas",
+    "instructions": "Mantén las palmas enfrentadas mientras flexionas los codos y bajas las mancuernas."
+  },
+  {
+    "id": 64,
+    "name": "Curl concentrado",
+    "muscleGroup": "Bíceps",
+    "equipment": "Mancuerna y banco plano",
+    "instructions": "En posición sentada, apoya el brazo en la cara interna del muslo y flexiona el codo. Baja despacio y cambia de brazo."
+  },
+  {
+    "id": 65,
+    "name": "Curl en banco inclinado",
+    "muscleGroup": "Bíceps",
+    "equipment": "Mancuernas y banco inclinado",
+    "instructions": "Con la espalda apoyada y los brazos a los lados, flexiona los codos sin adelantar los hombros y vuelve a bajar."
+  },
+  {
+    "id": 66,
+    "name": "Curl con banda",
+    "muscleGroup": "Bíceps",
+    "equipment": "Banda elástica",
+    "instructions": "Pisa la banda, toma los extremos con las palmas hacia arriba y flexiona los codos manteniéndolos cerca del torso."
+  },
+  {
+    "id": 67,
+    "name": "Curl en polea baja",
+    "muscleGroup": "Bíceps",
+    "equipment": "Polea baja",
+    "instructions": "Sujeta el agarre con las palmas hacia arriba y acércalo a los hombros sin mover los codos hacia delante."
+  },
+  {
+    "id": 68,
+    "name": "Curl predicador",
+    "muscleGroup": "Bíceps",
+    "equipment": "Barra Z y banco predicador",
+    "instructions": "Apoya los brazos en el banco, eleva la barra flexionando los codos y desciende sin dejar caer el peso."
+  },
+  {
+    "id": 69,
+    "name": "Dominadas con agarre supino",
+    "muscleGroup": "Bíceps",
+    "equipment": "Barra de dominadas",
+    "instructions": "Con las palmas orientadas hacia ti, flexiona los codos para subir hacia la barra y baja sin balancearte."
+  },
+  {
+    "id": 70,
+    "name": "Curl con resistencia manual",
+    "muscleGroup": "Bíceps",
+    "equipment": "Peso corporal",
+    "instructions": "Flexiona un codo mientras la otra mano ofrece resistencia suave sobre el antebrazo. Regresa despacio y cambia de brazo."
+  },
+  {
+    "id": 71,
+    "name": "Extensión de tríceps con cuerda",
+    "muscleGroup": "Tríceps",
+    "equipment": "Polea y cuerda",
+    "instructions": "Mantén los codos junto al torso y empuja la cuerda hacia abajo separando sus extremos. Regresa con control."
+  },
+  {
+    "id": 72,
+    "name": "Extensión de tríceps con barra en polea",
+    "muscleGroup": "Tríceps",
+    "equipment": "Polea alta",
+    "instructions": "Sujeta la barra con las palmas hacia abajo y extiende los codos sin mover los brazos hacia atrás. Regresa despacio."
+  },
+  {
+    "id": 73,
+    "name": "Extensión sobre la cabeza con mancuerna",
+    "muscleGroup": "Tríceps",
+    "equipment": "Mancuerna",
+    "instructions": "Sujeta la mancuerna con ambas manos sobre la cabeza, flexiona los codos para bajarla detrás de la cabeza y vuelve a extenderlos."
+  },
+  {
+    "id": 74,
+    "name": "Patada de tríceps con mancuerna",
+    "muscleGroup": "Tríceps",
+    "equipment": "Mancuerna",
+    "instructions": "Inclina el torso y mantén el brazo junto al cuerpo. Extiende el codo hacia atrás y vuelve a flexionarlo. Cambia de lado."
+  },
+  {
+    "id": 75,
+    "name": "Press de banca con agarre cerrado",
+    "muscleGroup": "Tríceps",
+    "equipment": "Barra y banco plano",
+    "instructions": "Con las manos al ancho de los hombros, baja la barra manteniendo los codos cerca del cuerpo y empuja hacia arriba."
+  },
+  {
+    "id": 76,
+    "name": "Flexiones con agarre estrecho",
+    "muscleGroup": "Tríceps",
+    "equipment": "Peso corporal",
+    "instructions": "Coloca las manos bajo los hombros y baja el cuerpo en bloque con los codos cerca del torso. Empuja para subir."
+  },
+  {
+    "id": 77,
+    "name": "Extensión de tríceps en pared",
+    "muscleGroup": "Tríceps",
+    "equipment": "Pared",
+    "instructions": "Apoya las manos en la pared y flexiona los codos acercando los antebrazos a ella. Extiende los codos para volver."
+  },
+  {
+    "id": 78,
+    "name": "Extensión de tríceps con banda",
+    "muscleGroup": "Tríceps",
+    "equipment": "Banda elástica",
+    "instructions": "Con la banda sujeta a un anclaje alto y firme, estira los codos junto al cuerpo y regresa lentamente."
+  },
+  {
+    "id": 79,
+    "name": "Press francés con barra Z",
+    "muscleGroup": "Tríceps",
+    "equipment": "Barra Z y banco plano",
+    "instructions": "Túmbate en el banco con la barra sobre los hombros, flexiona los codos para acercarla detrás de la cabeza y vuelve a extenderlos."
+  },
+  {
+    "id": 80,
+    "name": "Extensión de tríceps en máquina",
+    "muscleGroup": "Tríceps",
+    "equipment": "Máquina de tríceps",
+    "instructions": "Ajusta el asiento y apoya los brazos en el soporte. Extiende los codos contra la resistencia y vuelve con control."
+  }
+]

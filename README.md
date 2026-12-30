@@ -1,6 +1,42 @@
 # Forja Rep
 
-[Pruebas y capturas](docs/testing.md) · [Componentes de interfaz](docs/components.md) · [Arquitectura](docs/design.md)
+## Entrega parcial · Apartados 1 a 6
+
+**Matias Nicolas Meneghin Alcazar** · Fase 5 · Aplicación fullstack
+
+Forja Rep está en desarrollo. **El registro y el inicio de sesión aún no están disponibles para los usuarios.** Para evaluar el avance sin crear una cuenta, se pueden consultar las [pruebas y capturas de pantalla](docs/testing.md), la [guía de componentes](docs/components.md) y el [tablero de Trello](https://trello.com/b/CoqltOO1).
+
+En la demostración local se pueden explorar 80 ejercicios de ocho grupos musculares, consultar instrucciones y preparar una selección temporal. La biblioteca utiliza el estado global de React y una copia local del catálogo. Para probarla basta con ejecutar el proyecto sin configurar Supabase ni crear un archivo `.env`.
+
+### Cómo probar la aplicación en local
+
+Con Node.js y npm instalados, abrir una terminal en la raíz del proyecto y ejecutar estos dos comandos.
+
+```sh
+npm ci
+npm run dev
+```
+
+En PowerShell se puede usar `npm.cmd` en lugar de `npm`. Abrir la dirección local que muestra Vite.
+
+1. Pulsar **Comenzar** en la portada. Se abre la biblioteca en `/ejercicios`.
+2. Elegir **Pecho**. Deberían quedar diez tarjetas. Buscar «press de banca».
+3. Abrir **Ver instrucciones** y cerrar la ficha con Escape.
+4. Pulsar **+**, volver al inicio y entrar otra vez. **Seleccionados (1)** permite ver la selección compartida.
+5. Quitar el ejercicio con la marca de verificación y pulsar **Limpiar filtros** para recuperar el catálogo completo.
+
+La selección se mantiene al cambiar de página y se borra al recargar la aplicación. La integración con la API de Express y el guardado de rutinas se desarrollarán más adelante.
+
+| Apartado | Evidencia |
+|---|---|
+| 1. Metodologías | [Agile, Scrum y Kanban](docs/agile.md) |
+| 2. Idea | [Problema, usuarios y alcance de la primera versión](docs/idea.md) |
+| 3. Organización | [Tablero de Trello](https://trello.com/b/CoqltOO1) |
+| 4. Preparación | [Organización del trabajo](docs/project-management.md) y [dependencias](package.json) |
+| 5. Arquitectura | [Modelo, contratos y flujo de datos](docs/design.md) |
+| 6. Componentes | [Guía de componentes](docs/components.md), [tarjeta](src/components/exercises/ExerciseCard.tsx) y [pruebas](docs/testing.md) |
+
+![Biblioteca filtrada por pecho con un ejercicio seleccionado](docs/images/biblioteca-escritorio.png)
 
 ## 1. Descripción del proyecto
 
@@ -39,7 +75,7 @@ La aplicación estará dirigida a:
 - Usuarios que quieren crear sus propias rutinas.
 - Personas interesadas en mejorar su rendimiento físico.
 
-## 4. Funcionalidades principales
+## 4. Funcionalidades previstas para la aplicación completa
 
 ### Gestión de usuarios
 - Registro de nuevos usuarios.
@@ -114,7 +150,6 @@ La aplicación estará dirigida a:
 | Git | Control de versiones |
 | GitHub | Alojamiento del repositorio |
 | Trello | Organización de tareas |
-| Vercel | Despliegue de la aplicación |
 
 ## 7. Arquitectura de la aplicación
 
@@ -146,18 +181,18 @@ sistema de autenticación de usuarios.
 
 ### Tablero de gestión del proyecto
 
-[Acceder al tablero de Trello de Forja Rep] https://trello.com/b/CoqltOO1/forjarep-20-desarrollo-fullstack
+[Acceder al tablero de Trello de Forja Rep](https://trello.com/b/CoqltOO1)
 
 Para la organización del proyecto se utilizará Kanban
 mediante un tablero de Trello.
 
 El tablero estará dividido en las siguientes columnas:
 
-- Backlog
-- To Do
-- In Progress
-- Review
-- Done
+- Tareas pendientes
+- Próximo por hacer
+- En desarrollo
+- En revisión
+- Finalizado
 
 Cada funcionalidad se dividirá en tareas y subtareas técnicas
 para facilitar el seguimiento del desarrollo.
@@ -188,16 +223,14 @@ poner en práctica los siguientes conocimientos:
 - Autenticación de usuarios.
 - Gestión de bases de datos relacionales.
 - Metodologías ágiles.
-- Control de versiones y despliegue.
+- Control de versiones.
 
 ## 11. Estado del proyecto
 
-Ya están disponibles los seis componentes básicos de interfaz y el catálogo
-de 80 ejercicios en Supabase. Se ha comprobado la lectura del catálogo con
-una sesión de prueba. El siguiente paso es conectar la navegación de la aplicación.
+La portada y la biblioteca de ejercicios ya están conectadas mediante React Router. La interfaz incluye seis componentes básicos y la tarjeta `ExerciseCard`. La selección es temporal. También se verificó la lectura de los 80 ejercicios de Supabase con una sesión de prueba independiente. El registro, el inicio de sesión, la página 404 y la API de Express quedan para las fases siguientes.
 
 ## 12. Autor
 
-Matías Meneghin
+Matias Nicolas Meneghin Alcazar
 
 Proyecto de desarrollo web Fullstack.
