@@ -1,5 +1,7 @@
 # Forja Rep
 
+[Pruebas y capturas](docs/testing.md) · [Componentes de interfaz](docs/components.md) · [Arquitectura](docs/design.md)
+
 ## 1. Descripción del proyecto
 
 Forja Rep es una aplicación web fullstack orientada al fitness,
@@ -190,7 +192,9 @@ poner en práctica los siguientes conocimientos:
 
 ## 11. Estado del proyecto
 
-Proyecto en fase inicial de planificación y desarrollo.
+Ya están disponibles los seis componentes básicos de interfaz y el catálogo
+de 80 ejercicios en Supabase. Se ha comprobado la lectura del catálogo con
+una sesión de prueba. El siguiente paso es conectar la navegación de la aplicación.
 
 ## 12. Autor
 
